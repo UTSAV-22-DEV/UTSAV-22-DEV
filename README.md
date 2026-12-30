@@ -1,4 +1,4 @@
-<img src="./assets/stack.svg?v=2" width="100%" alt="Utsav Kumar • Incoming Developer at Red Hat">
+<img src="./assets/stack.svg?v=3" width="100%" alt="Utsav Kumar • Incoming Developer at Red Hat">
 
 <p align="center">
   <a href="#problem-solving"><strong>Problem solving</strong></a> &nbsp;·&nbsp;
@@ -22,20 +22,7 @@ I'm Utsav, a final-year Computer Science and Business Systems student at **BMS C
 | [**CodeChef**](https://www.codechef.com/users/utsavkumar1283) | **1,346 solved** · 11 contests · 1,240 peak rating |
 | [**Codolio**](https://codolio.com/profile/cLSAwCOh) | **27 contests** across platforms · 17 awards |
 
-My LeetCode practice includes **147** problems on dynamic programming, **133** on hash tables and **30** on backtracking. I also solve problems on [GeeksforGeeks](https://www.geeksforgeeks.org/user/utsavkum2i9l) and [Codeforces](https://codeforces.com/profile/utsavkumar1283).
-
 <!-- problem-solving:end -->
-
-**Quick challenge** · Given `[2, 4, 1, 7]`, change the second value to `9`. What's the sum of the last three values? How would you handle a million updates and range queries?
-
-<details>
-<summary><strong>Reveal the answer and the faster approach</strong></summary>
-
-**17.** The last three values are now `9 + 1 + 7`.
-
-A prefix sum array gives constant-time range sums, but changing one value can force you to rebuild every sum after it. A **Fenwick tree** stores partial sums. Add the difference `+5` to the affected nodes, then subtract two prefix sums to answer a range query. Both operations take **O(log n)** time.
-
-</details>
 
 ## Open source
 
