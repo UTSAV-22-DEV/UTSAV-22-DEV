@@ -1,456 +1,83 @@
-<div align="center">
+<img src="./assets/stack.svg" width="100%" alt="Utsav Kumar • Developer tools and AI infrastructure">
 
-# Utsav Kumar
+<p align="center">
+  <strong>Incoming Developer at Red Hat</strong> · CS &amp; Business Systems at BMSCE · Bengaluru
+</p>
 
-### Incoming Developer @ Red Hat
+<p align="center">
+  <a href="#open-source">Open source</a> &nbsp;·&nbsp;
+  <a href="#projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#predict-the-output">Predict the output</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/utsav-kumar-115441291/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:utsavkumar1283@gmail.com">Email</a>
+</p>
 
-Software · Backend · AI · Open Source
+I build developer tools in Go and TypeScript. When Podman AI Lab shows **CPU Inference**, can the model answer a prompt? My [Playwright test](https://github.com/containers/podman-desktop-extension-ai-lab/pull/5221/files) asks for the capital of France and checks for `Paris`.
 
-<br>
+## Open source
 
-<a href="https://github.com/UTSAV-22-DEV">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
+<!-- contributions:start -->
 
-<a href="https://www.linkedin.com/in/utsav-kumar-115441291/">
-<img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
+| Project | What I worked on |
+| :--- | :--- |
+| **Podman Desktop**<br>🟣 Merged | Added [custom commands for pod terminals](https://github.com/podman-desktop/extension-kubernetes-dashboard/pull/1648) and [font preferences for logs and editors](https://github.com/podman-desktop/extension-kubernetes-dashboard/pull/1661). |
+| **IPython**<br>🟣 Merged | [Fixed installation on Cygwin](https://github.com/ipython/ipython/pull/15247) by skipping an unsupported dependency. |
+| **Podman AI Lab**<br>🟢 Open | Wrote a [CPU inference test](https://github.com/containers/podman-desktop-extension-ai-lab/pull/5221) that checks both the UI and the chat API. |
+| **KubeVirt**<br>🟢 Open | Proposed a [correction to the per-node logging example](https://github.com/kubevirt/user-guide/pull/1083) so the YAML matches the API schema. |
 
-<a href="mailto:utsavkumar1283@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-</div>
-
----
-
-## 👋 About Me
-
-I'm Utsav, a Computer Science student interested in building
-backend systems, developer tools, and AI-powered applications.
-
-- 🎓 Computer Science & Business Systems
-- 💼 Incoming Developer @ **Red Hat**
-- 💻 Interested in Backend & Systems Engineering
-- 🤖 Exploring AI Engineering
-- 🌱 Learning through Open Source and projects
-- 📍 Bengaluru, India
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<a href="https://github.com/UTSAV-22-DEV">
-<img src="https://github-readme-stats.vercel.app/api?username=UTSAV-22-DEV&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" width="48%">
-</a>
-
-<a href="https://github.com/UTSAV-22-DEV">
-<img src="https://streak-stats.demolab.com/?user=UTSAV-22-DEV&hide_border=true&theme=transparent" width="48%">
-</a>
-
-</div>
-
-### 🟩 Contribution History
-
-<div align="center">
-
-<a href="https://github.com/UTSAV-22-DEV">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=UTSAV-22-DEV&theme=github-compact&hide_border=true&area=true" width="100%">
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<a href="https://github.com/UTSAV-22-DEV">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=UTSAV-22-DEV&theme=github_dark" width="100%">
-</a>
-
-</div>
-
----
-
-## 🧩 Problem Solving
-
-<div align="center">
-
-<a href="https://leetcode.com/u/utsav_24_leet/">
-<img src="https://img.shields.io/badge/LEETCODE-utsav__24__leet-FFA116?style=for-the-badge&logo=leetcode&logoColor=white">
-</a>
-
-<a href="https://codolio.com/profile/cLSAwCOh">
-<img src="https://img.shields.io/badge/CODOLIO-Developer%20Profile-7C3AED?style=for-the-badge">
-</a>
-
-</div>
-
-<br>
-
-<table align="center">
-<tr>
-
-<td align="center" width="50%">
-
-### 🟠 LeetCode
-
-**utsav_24_leet**
-
-<br><br>
-
-Algorithms · Data Structures · Problem Solving
-
-<br><br>
-
-<a href="https://leetcode.com/u/utsav_24_leet/">
-View LeetCode Profile →
-</a>
-
-</td>
-
-<td align="center" width="50%">
-
-### 🟣 Codolio
-
-**Utsav Kumar**
-
-<br><br>
-
-🏆 **Among the Top 1000 Developers Globally**
-
-<br><br>
-
-<a href="https://codolio.com/profile/cLSAwCOh">
-View Codolio Profile →
-</a>
-
-</td>
-
-</tr>
-</table>
-
----
-
-## 🛠 Tech Stack
-
-<table align="center">
-
-<tr>
-
-<td align="center" width="200">
-
-### Languages
-
-Python  
-Java  
-C++  
-JavaScript  
-TypeScript  
-SQL
-
-</td>
-
-<td align="center" width="200">
-
-### Backend
-
-FastAPI  
-Flask  
-Node.js  
-REST APIs  
-Redis  
-Async Processing
-
-</td>
-
-<td align="center" width="200">
-
-### Databases
-
-PostgreSQL  
-MySQL  
-MongoDB  
-Vector Search  
-Full-Text Search
-
-</td>
-
-<td align="center" width="200">
-
-### Infrastructure
-
-Docker  
-AWS  
-Nginx  
-GitHub Actions  
-Linux  
-Git
-
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center" colspan="4">
-
-### AI Engineering
-
-LangGraph · LangChain · RAG · LLM APIs · Embeddings · Multi-Agent Systems
-
-</td>
-
-</tr>
-
-</table>
-
----
-
-## 🚀 Projects
-
-<table>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 🔎 Visum
-
-A website analysis platform that evaluates
-websites across multiple AI-readiness checks.
-
-**Focus**
-
-`FastAPI` · `PostgreSQL` · `Playwright` · `Docker`
-
-<br>
-
-<a href="https://github.com/UTSAV-22-DEV">
-View GitHub →
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🤖 Multi-Agent Research
-
-A research platform combining web search,
-retrieval, verification, and report generation.
-
-**Focus**
-
-`Python` · `RAG` · `Agents` · `Vector Search`
-
-<br>
-
-<a href="https://github.com/UTSAV-22-DEV">
-View GitHub →
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 🧠 Plasma
-
-A developer platform built across
-frontend, backend, and authentication services.
-
-**Focus**
-
-`JavaScript` · `Backend` · `APIs`
-
-<br>
-
-<a href="https://github.com/UTSAV-22-DEV">
-View GitHub →
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🔧 Developer Tools
-
-Exploring tools that make software development
-more automated, reliable, and easier to maintain.
-
-**Focus**
-
-`Automation` · `Backend` · `AI`
-
-</td>
-
-</tr>
-
-</table>
-
----
-
-## 🌱 Currently Exploring
+<!-- contributions:end -->
 
 <details>
-<summary><b>⚙️ Systems & Infrastructure</b></summary>
+<summary><strong>Inside the Podman patch · What if a container has no shell?</strong></summary>
 
-<br>
+A database container might have `psql` but no `sh`. My change lets you set a command on the pod, then override it for one container.
 
-- Linux internals
-- Containers
-- Kubernetes
-- Distributed systems
-- Cloud architecture
-- Computer networks
+```yaml
+metadata:
+  annotations:
+    kubernetes-dashboard.podman-desktop.io/shell: /bin/sh
+    kubernetes-dashboard.podman-desktop.io/shell.db: psql -U myuser
+```
+
+Open the terminal for `db` and the dashboard starts `psql` directly. Other containers inherit the pod's `/bin/sh` setting.
+
+[Read the implementation and tests →](https://github.com/podman-desktop/extension-kubernetes-dashboard/pull/1648/files)
+
+</details>
+
+[Open pull requests ↗](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AUTSAV-22-DEV+is%3Aopen+sort%3Aupdated-desc&type=pullrequests) · [Merged upstream ↗](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AUTSAV-22-DEV+is%3Amerged+-user%3AUTSAV-22-DEV+sort%3Aupdated-desc&type=pullrequests)
+
+## Projects
+
+<!-- projects:start -->
+
+- **[LabLens](https://github.com/UTSAV-22-DEV/lablens)** · A Go CLI that reads model workloads from JSON and flags missing measurements, stopped workloads and resource limit violations. [Try a test case below ↓](#predict-the-output)
+- **[Twiggy Genie](https://github.com/UTSAV-22-DEV/twiggy-genie)** · A food ordering sandbox with a React UI and eight MCP tools. [Try as guest](https://twiggy-genie-utsav.onrender.com) and build a vegetarian order under ₹500.
+- **[Visum](https://github.com/UTSAV-22-DEV/visum)** · Checks how websites appear to AI crawlers. [See why two checks went missing in production](https://github.com/UTSAV-22-DEV/visum/pull/13).
+- **[Plasma CI](https://github.com/UTSAV-22-DEV/Plasma-CI)** · A CI simulator that queues builds in SQLite, assigns workers and retries failed jobs.
+
+<!-- projects:end -->
+
+## Predict the output
+
+LabLens sets a limit of **8 CPUs**. A running workload reports **9 CPUs** and has no memory reading. Pick the result to check your answer.
+
+<details>
+<summary><code>CPU_EXCEEDED</code></summary>
+
+That would be right if memory were known and within its limit. With no reading, the evaluator returns before it reaches the CPU check.
 
 </details>
 
 <details>
-<summary><b>🤖 AI Engineering</b></summary>
+<summary><code>INCOMPLETE</code></summary>
 
-<br>
+**Correct.** LabLens checks for missing memory first. Supply `4096` MiB and the result changes to `CPU_EXCEEDED`. Supply `8193` MiB and both limits are exceeded, so it returns `MULTIPLE_VIOLATIONS`.
 
-- RAG systems
-- Multi-agent architectures
-- LLM applications
-- Retrieval systems
-- Evaluation
-- AI developer tools
-
-</details>
-
-<details>
-<summary><b>🌐 Open Source</b></summary>
-
-<br>
-
-Learning how large open-source projects are structured,
-reviewed, developed, and maintained.
-
-Interested in:
-
-- Developer tooling
-- Python
-- Linux
-- Cloud infrastructure
-- AI/ML
+[Read the Go function](https://github.com/UTSAV-22-DEV/lablens/blob/0065c398dc44a517ad4eb80dafcc5a701af6941a/cmd/ai-monitor/evaluator.go) · [See the test cases](https://github.com/UTSAV-22-DEV/lablens/blob/0065c398dc44a517ad4eb80dafcc5a701af6941a/cmd/ai-monitor/evaluator_test.go)
 
 </details>
 
 ---
 
-## 🏆 Milestones
-
-<table align="center">
-
-<tr>
-
-<td>🥇</td>
-<td><b>Top 1000</b></td>
-<td>Among the top 1000 developers globally on Codolio</td>
-
-</tr>
-
-<tr>
-
-<td>💻</td>
-<td><b>Problem Solving</b></td>
-<td>Active problem solving across multiple platforms</td>
-
-</tr>
-
-<tr>
-
-<td>🌐</td>
-<td><b>Open Source</b></td>
-<td>Contributed to IPython / Project Jupyter</td>
-
-</tr>
-
-<tr>
-
-<td>🚀</td>
-<td><b>Red Hat</b></td>
-<td>Incoming Developer @ Red Hat</td>
-
-</tr>
-
-</table>
-
----
-
-## 📚 Learning Path
-
-<div align="center">
-
-Backend Systems  
-↓  
-Distributed Systems  
-↓  
-Cloud & Kubernetes  
-↓  
-Developer Tools  
-↓  
-AI Engineering
-
-</div>
-
----
-
-## 🔗 Connect
-
-<div align="center">
-
-### Let's Connect
-
-<br>
-
-<a href="https://github.com/UTSAV-22-DEV">
-<img src="https://img.shields.io/badge/GitHub-UTSAVKUMAR--22--DEV-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
-<a href="https://www.linkedin.com/in/utsav-kumar-115441291/">
-<img src="https://img.shields.io/badge/LinkedIn-Utsav%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="https://leetcode.com/u/utsav_24_leet/">
-<img src="https://img.shields.io/badge/LeetCode-utsav__24__leet-FFA116?style=for-the-badge&logo=leetcode&logoColor=white">
-</a>
-
-<a href="https://codolio.com/profile/cLSAwCOh">
-<img src="https://img.shields.io/badge/Codolio-Profile-7C3AED?style=for-the-badge">
-</a>
-
-<a href="mailto:utsavkumar1283@gmail.com">
-<img src="https://img.shields.io/badge/Email-utsavkumar1283%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-<br><br>
-
-<a href="https://github.com/UTSAV-22-DEV">GitHub</a>
-&nbsp; · &nbsp;
-<a href="https://www.linkedin.com/in/utsav-kumar-115441291/">LinkedIn</a>
-&nbsp; · &nbsp;
-<a href="https://leetcode.com/u/utsav_24_leet/">LeetCode</a>
-&nbsp; · &nbsp;
-<a href="https://codolio.com/profile/cLSAwCOh">Codolio</a>
-&nbsp; · &nbsp;
-<a href="mailto:utsavkumar1283@gmail.com">Email</a>
-
-</div>
-
----
-
-<div align="center">
-
-### Thanks for visiting 👋
-
-<sub>Building · Learning · Contributing</sub>
-
-</div>
+**More from me** · [Repositories](https://github.com/UTSAV-22-DEV?tab=repositories) · [LeetCode](https://leetcode.com/u/utsav_24_leet/) · [Codolio](https://codolio.com/profile/cLSAwCOh)
