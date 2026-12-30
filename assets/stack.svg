@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="264" viewBox="0 0 1080 264" role="img" aria-labelledby="title desc">
-  <title id="title">Utsav Kumar — Developer tools and AI infrastructure</title>
+  <title id="title">Utsav Kumar — Incoming Developer at Red Hat</title>
   <desc id="desc">A terminal on a stack of three servers connected by circuit traces.</desc>
   <defs>
     <radialGradient id="bg" cx="78%" cy="30%" r="78%">
@@ -71,7 +71,7 @@
     <g font-family="Arial, Helvetica, sans-serif">
       <text x="54" y="65" font-family="monospace" font-size="19" letter-spacing="2" fill="#72f1cd">~/utsav-22-dev</text>
       <text x="49" y="151" font-size="76" font-weight="700" letter-spacing="-3" fill="#f4f8ff">Utsav Kumar</text>
-      <text x="54" y="207" font-size="27" fill="#c6dceb">Developer tools <tspan fill="#76f6d4"> / </tspan> AI infrastructure</text>
+      <text x="54" y="207" font-size="27" fill="#c6dceb">Incoming Developer at <tspan fill="#76f6d4" font-weight="bold">Red Hat</tspan></text>
     </g>
   </g>
 </svg>
