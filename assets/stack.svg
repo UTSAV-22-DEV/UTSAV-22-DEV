@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="264" viewBox="0 0 1080 264" role="img" aria-labelledby="title desc">
+  <title id="title">Utsav Kumar — Developer tools and AI infrastructure</title>
+  <desc id="desc">A terminal on a stack of three servers connected by circuit traces.</desc>
+  <defs>
+    <radialGradient id="bg" cx="78%" cy="30%" r="78%">
+      <stop stop-color="#123951"/><stop offset=".56" stop-color="#0b2036"/><stop offset="1" stop-color="#091427"/>
+    </radialGradient>
+    <linearGradient id="lid" x2="1" y2=".65">
+      <stop stop-color="#a1ffdf"/><stop offset="1" stop-color="#23d7c3"/>
+    </linearGradient>
+    <linearGradient id="panel">
+      <stop stop-color="#1e5171"/><stop offset="1" stop-color="#14314f"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#7bbfdd" opacity=".27"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1080" height="264" rx="20"/></clipPath>
+    <path id="trace" d="M542 145h76l74 37 120-60 116 58 77-38h80"/>
+    <path id="branch" d="M647 1l89 45-89 44 119 60 84-42 128-64h105"/>
+    <path id="out" d="M757 270l-75-38 147-74 155 78 100-50"/>
+    <g id="unit" stroke-linejoin="round" stroke-width="1.8">
+      <path d="M-96 0 0-48 96 0 0 48Z" fill="#17496a" stroke="#61abc6"/>
+      <path d="M-96 0v23L0 71V48Z" fill="url(#panel)" stroke="#60a0bf"/>
+      <path d="M96 0v23L0 71V48Z" fill="#0d2542" stroke="#5390b4"/>
+      <path d="M-82 18l28 14" stroke="#5affd4" stroke-width="4" stroke-linecap="round"/>
+      <path d="M28 45l48-24" stroke="#5086a3" stroke-width="8" stroke-dasharray="3 4"/>
+      <circle cx="-19" cy="50" r="3" fill="#ffac76"/>
+    </g>
+    <g id="port">
+      <path d="M-23 0v13L0 25l23-12V0" fill="#0b2336" stroke="#529ab1"/>
+      <path d="M-23 0 0-12 23 0 0 12Z" fill="#164859" stroke="#8ff4e1"/>
+      <path d="M-10 0 0-5 10 0 0 5Z" fill="#67f1ce"/>
+    </g>
+  </defs>
+  <style>
+    .packet { stroke-dasharray: 14 206; stroke-linecap: round; }
+    @media (prefers-reduced-motion: no-preference) {
+      .packet { animation: route 4s linear infinite; }
+      .packet.alt { animation-duration: 5.5s; animation-direction: reverse; }
+      @keyframes route { to { stroke-dashoffset: -220; } }
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="264" fill="url(#bg)"/>
+    <rect x="508" width="572" height="264" fill="url(#grid)"/>
+    <g fill="none" stroke-width="2">
+      <g stroke="#28607a">
+        <use xlink:href="#trace"/><use xlink:href="#branch"/><use xlink:href="#out"/>
+        <path d="M580 115h42l70 35 66-33M910 84l96-48h76M1064 0l-98 49 114 57M873 270l-78-39 42-21 120 60"/>
+      </g>
+      <g stroke="#5df0d1" stroke-width="3">
+        <use class="packet" xlink:href="#trace"/><use class="packet alt" xlink:href="#branch"/>
+        <use class="packet" xlink:href="#out" stroke="#ffa777"/>
+      </g>
+    </g>
+    <g fill="#74e7d6">
+      <circle cx="542" cy="145" r="4"/><circle cx="580" cy="115" r="4"/>
+      <circle cx="795" cy="231" r="4"/><circle cx="966" cy="49" r="4"/>
+    </g>
+    <use xlink:href="#port" x="650" y="80"/>
+    <use xlink:href="#port" x="1002" y="129"/>
+    <use xlink:href="#port" x="691" y="171"/>
+    <g transform="translate(828 80)">
+      <path d="M-128 97 0 33 128 97 0 161Z" fill="#071c2e" stroke="#34748d" stroke-width="2"/>
+      <use xlink:href="#unit" y="72"/>
+      <use xlink:href="#unit" y="36"/>
+      <use xlink:href="#unit"/>
+      <path d="M-96 0 0-48 96 0 0 48Z" fill="url(#lid)" stroke="#bdffed" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-36-13 -12-1 -36 11M-1 14H30" fill="none" stroke="#083045" stroke-width="8" stroke-linecap="square" transform="translate(5 0)"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="54" y="65" font-family="monospace" font-size="19" letter-spacing="2" fill="#72f1cd">~/utsav-22-dev</text>
+      <text x="49" y="151" font-size="76" font-weight="700" letter-spacing="-3" fill="#f4f8ff">Utsav Kumar</text>
+      <text x="54" y="207" font-size="27" fill="#c6dceb">Developer tools <tspan fill="#76f6d4"> / </tspan> AI infrastructure</text>
+    </g>
+  </g>
+</svg>
