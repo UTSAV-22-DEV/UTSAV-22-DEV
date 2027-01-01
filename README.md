@@ -1,50 +1,99 @@
-# Utsav Kumar
+<a href="https://www.gitskins.com/cards?theme=zen&username=UTSAV-22-DEV">
+  <img src="https://www.gitskins.com/api/section/hero?username=UTSAV-22-DEV&amp;theme=zen&amp;style=aura" width="100%" alt="Utsav Kumar · GitHub profile and languages">
+</a>
 
-**Incoming Developer at Red Hat** &nbsp; / &nbsp; Bengaluru, India
+<p align="center">
+  <strong>Incoming Developer at Red Hat</strong> <img src="https://cdn.simpleicons.org/redhat/EE0000" width="22" alt=""> &nbsp; · &nbsp; BMS College of Engineering, Bengaluru
+</p>
 
-I build developer tools for containers and CI systems. I contribute to Podman Desktop and IPython, and I’m finishing my degree in Computer Science and Business Systems at BMS College of Engineering.
+<p align="center">
+  <a href="#problem-solving"><strong>Problem solving</strong></a> &nbsp;·&nbsp;
+  <a href="#open-source"><strong>Open source</strong></a> &nbsp;·&nbsp;
+  <a href="#projects"><strong>Projects</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/utsav-kumar-115441291/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:utsavkumar1283@gmail.com">Email</a>
+</p>
 
-[Email](mailto:utsavkumar1283@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/utsav-kumar-115441291/) &nbsp; · &nbsp; [Merged contributions](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AUTSAV-22-DEV+is%3Amerged+-user%3AUTSAV-22-DEV+sort%3Aupdated-desc&type=pullrequests)
-
-## Open source
-
-<!-- contributions:start -->
-
-### Podman Desktop
-
-Some database containers ship with `psql` but lack a shell. Opening a terminal in one of them could fail before you could run a query.
-
-I added [custom terminal commands](https://github.com/podman-desktop/extension-kubernetes-dashboard/pull/1648) so you can set a default for the pod and override it for individual containers. The database container can now open directly in `psql` while the others use `/bin/sh`.
-
-[Implementation and tests](https://github.com/podman-desktop/extension-kubernetes-dashboard/pull/1648/files) &nbsp; · &nbsp; [Font preferences for logs and editors](https://github.com/podman-desktop/extension-kubernetes-dashboard/pull/1661)
-
-### Other contributions
-
-- **IPython** — [Fixed installation on Cygwin](https://github.com/ipython/ipython/pull/15247) by skipping an unsupported dependency.
-- **Podman AI Lab** — [Wrote a Playwright test](https://github.com/containers/podman-desktop-extension-ai-lab/pull/5221) that runs a model on the CPU and checks its response through the UI.
-- **KubeVirt** — [Proposed a documentation fix](https://github.com/kubevirt/user-guide/pull/1083) to bring the per-node logging example in line with the API schema.
-
-<!-- contributions:end -->
-
-## Selected projects
-
-<!-- projects:start -->
-
-| Project | What it does |
-| :--- | :--- |
-| **[Plasma CI](https://github.com/UTSAV-22-DEV/Plasma-CI)** | Simulates a CI system with a SQLite build queue, worker assignment and automatic retries. |
-| **[LabLens](https://github.com/UTSAV-22-DEV/lablens)** | Checks model workloads for missing metrics, stopped jobs and resource limit violations. [Go evaluator](https://github.com/UTSAV-22-DEV/lablens/blob/0065c398dc44a517ad4eb80dafcc5a701af6941a/cmd/ai-monitor/evaluator.go) |
-| **[Visum](https://github.com/UTSAV-22-DEV/visum)** | Checks how websites appear to AI crawlers. [How I tracked down two missing checks in production](https://github.com/UTSAV-22-DEV/visum/pull/13) |
-| **[Twiggy Genie](https://github.com/UTSAV-22-DEV/twiggy-genie)** | Pairs a React ordering interface with eight MCP tools for building food orders. [Try the demo](https://twiggy-genie-utsav.onrender.com) |
-
-<!-- projects:end -->
+I'm a final-year Computer Science and Business Systems student. I solve algorithm problems in C++ and Python. In open source, I work on Podman Desktop, KubeVirt and IPython.
 
 ## Problem solving
 
 <!-- problem-solving:start -->
 
-I practice algorithms in C++ and Python. I’ve solved **735 problems on [LeetCode](https://leetcode.com/u/utsav-22-dev/)**, including **126 hard problems**, and **1,346 on [CodeChef](https://www.codechef.com/users/utsavkumar1283)**.
+**2,197 problems solved** across four platforms · **563 active days** · Longest streak of **145 days**
 
-[Contest history and activity on Codolio](https://codolio.com/profile/cLSAwCOh)
+| Profile | Highlights |
+| :--- | :--- |
+| [**LeetCode**](https://leetcode.com/u/utsav-22-dev/) | **735 solved** · 214 Easy · 395 Medium · **126 Hard** · 500 Days Badge |
+| [**CodeChef**](https://www.codechef.com/users/utsavkumar1283) | **1,346 solved** · 11 contests · 1,240 peak rating |
+| [**Codolio**](https://codolio.com/profile/cLSAwCOh) | **27 contests** across platforms · 17 awards |
 
 <!-- problem-solving:end -->
+
+## Open source
+
+<!-- contributions:start -->
+
+| Project | What I worked on |
+| :--- | :--- |
+| **Podman Desktop**<br>🟣 Merged | Added [custom commands for pod terminals](https://github.com/podman-desktop/extension-kubernetes-dashboard/pull/1648) and [font preferences for logs and editors](https://github.com/podman-desktop/extension-kubernetes-dashboard/pull/1661). |
+| **IPython**<br>🟣 Merged | [Fixed installation on Cygwin](https://github.com/ipython/ipython/pull/15247) by skipping an unsupported dependency. |
+| **Podman AI Lab**<br>🟢 Open | Wrote a [Playwright test for CPU inference](https://github.com/containers/podman-desktop-extension-ai-lab/pull/5221) that checks the UI and asks the model for the capital of France. |
+| **KubeVirt**<br>🟢 Open | Proposed a [correction to the per-node logging example](https://github.com/kubevirt/user-guide/pull/1083) so the YAML matches the API schema. |
+
+<!-- contributions:end -->
+
+<details>
+<summary><strong>What if a container has no shell? See my Podman fix</strong></summary>
+
+A database container might have `psql` but no `sh`. My change lets you set a command on the pod, then override it for one container.
+
+```yaml
+metadata:
+  annotations:
+    kubernetes-dashboard.podman-desktop.io/shell: /bin/sh
+    kubernetes-dashboard.podman-desktop.io/shell.db: psql -U myuser
+```
+
+Open the terminal for `db` and the dashboard starts `psql` directly. Other containers inherit the pod's `/bin/sh` setting.
+
+[Read the implementation and tests →](https://github.com/podman-desktop/extension-kubernetes-dashboard/pull/1648/files)
+
+</details>
+
+[Open pull requests ↗](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AUTSAV-22-DEV+is%3Aopen+sort%3Aupdated-desc&type=pullrequests) · [Merged upstream ↗](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AUTSAV-22-DEV+is%3Amerged+-user%3AUTSAV-22-DEV+sort%3Aupdated-desc&type=pullrequests)
+
+## Projects
+
+<!-- projects:start -->
+
+- **[LabLens](https://github.com/UTSAV-22-DEV/lablens)** · A Go CLI that reads model workloads from JSON and flags missing measurements, stopped workloads and resource limit violations.
+- **[Twiggy Genie](https://github.com/UTSAV-22-DEV/twiggy-genie)** · A food ordering sandbox with a React UI and eight MCP tools. [Try as guest](https://twiggy-genie-utsav.onrender.com) and build a vegetarian order under ₹500.
+- **[Visum](https://github.com/UTSAV-22-DEV/visum)** · Checks how websites appear to AI crawlers. [See why two checks went missing in production](https://github.com/UTSAV-22-DEV/visum/pull/13).
+- **[Plasma CI](https://github.com/UTSAV-22-DEV/Plasma-CI)** · A CI simulator that queues builds in SQLite, assigns workers and retries failed jobs.
+
+<!-- projects:end -->
+
+<details>
+<summary><strong>Test your debugging instincts · Which LabLens check runs first?</strong></summary>
+
+LabLens sets a limit of **8 CPUs**. A running workload reports **9 CPUs** and has no memory reading. Pick the result to check your answer.
+
+<details>
+<summary><code>CPU_EXCEEDED</code></summary>
+
+That would be right if memory were known and within its limit. With no reading, the evaluator returns before it reaches the CPU check.
+
+</details>
+
+<details>
+<summary><code>INCOMPLETE</code></summary>
+
+**Correct.** LabLens checks for missing memory first. Supply `4096` MiB and the result changes to `CPU_EXCEEDED`. Supply `8193` MiB and both limits are exceeded, so it returns `MULTIPLE_VIOLATIONS`.
+
+[Read the Go function](https://github.com/UTSAV-22-DEV/lablens/blob/0065c398dc44a517ad4eb80dafcc5a701af6941a/cmd/ai-monitor/evaluator.go) · [See the test cases](https://github.com/UTSAV-22-DEV/lablens/blob/0065c398dc44a517ad4eb80dafcc5a701af6941a/cmd/ai-monitor/evaluator_test.go)
+
+</details>
+</details>
+
+[Browse all repositories →](https://github.com/UTSAV-22-DEV?tab=repositories)
