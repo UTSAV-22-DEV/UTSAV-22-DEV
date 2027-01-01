@@ -1,4 +1,10 @@
-<img src="./assets/stack.svg?v=3" width="100%" alt="Utsav Kumar • Incoming Developer at Red Hat">
+<a href="https://www.gitskins.com/cards?theme=zen&username=UTSAV-22-DEV">
+  <img src="https://www.gitskins.com/api/section/hero?username=UTSAV-22-DEV&amp;theme=zen&amp;style=aura" width="100%" alt="Utsav Kumar · GitHub profile and languages">
+</a>
+
+<p align="center">
+  <strong>Incoming Developer at Red Hat</strong> <img src="https://cdn.simpleicons.org/redhat/EE0000" width="22" alt=""> &nbsp; · &nbsp; BMS College of Engineering, Bengaluru
+</p>
 
 <p align="center">
   <a href="#problem-solving"><strong>Problem solving</strong></a> &nbsp;·&nbsp;
@@ -8,7 +14,7 @@
   <a href="mailto:utsavkumar1283@gmail.com">Email</a>
 </p>
 
-I'm Utsav, a final-year Computer Science and Business Systems student at **BMS College of Engineering, Bengaluru**. I solve algorithm problems in C++ and Python and contribute to Podman Desktop, KubeVirt and IPython.
+I'm a final-year Computer Science and Business Systems student. I solve algorithm problems in C++ and Python. In open source, I work on Podman Desktop, KubeVirt and IPython.
 
 ## Problem solving
 
@@ -38,7 +44,7 @@ I'm Utsav, a final-year Computer Science and Business Systems student at **BMS C
 <!-- contributions:end -->
 
 <details>
-<summary><strong>Inside the Podman patch · What if a container has no shell?</strong></summary>
+<summary><strong>What if a container has no shell? See my Podman fix</strong></summary>
 
 A database container might have `psql` but no `sh`. My change lets you set a command on the pod, then override it for one container.
 
@@ -69,7 +75,7 @@ Open the terminal for `db` and the dashboard starts `psql` directly. Other conta
 <!-- projects:end -->
 
 <details>
-<summary><strong>Try a LabLens test case · Which check runs first?</strong></summary>
+<summary><strong>Test your debugging instincts · Which LabLens check runs first?</strong></summary>
 
 LabLens sets a limit of **8 CPUs**. A running workload reports **9 CPUs** and has no memory reading. Pick the result to check your answer.
 
